@@ -52,5 +52,11 @@ Useful for understanding:
 ---
 
 ### 📊 **4. CSV Batch Prediction**
-Upload a CSV with:
+Upload a CSV like:
+StockPrice,StrikePrice,TimeToMaturity,RiskFreeRate,Volatility,DividendYield
+100,90,1,0.05,0.2,0.02
+120,100,0.5,0.04,0.25,0.01
+80,85,1.5,0.03,0.3,0.015
+150,140,2,0.06,0.22,0.025
+90,95,0.8,0.045,0.18,0.02
 
